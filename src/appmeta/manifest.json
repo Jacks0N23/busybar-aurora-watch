@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.jacks0n23.aurorawatch",
+  "name": "Aurora Watch",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Aurora forecast for your sky, and a living northern-lights wallpaper for everyone else.",
+  "author": "Jacks0N23"
+}

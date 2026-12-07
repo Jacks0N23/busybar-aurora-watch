@@ -1,0 +1,36 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "mode": {
+      "type": "enum",
+      "label": "Mode",
+      "default": "auto",
+      "options": [
+        { "value": "auto", "label": "Auto: forecast where aurora can reach you" },
+        { "value": "watch", "label": "Forecast always" },
+        { "value": "wallpaper", "label": "Wallpaper only" }
+      ]
+    },
+    "location": { "type": "geolocation", "label": "Your sky (Auto: found by IP address)", "default": { "mode": "auto", "name": "By IP address" } },
+    "palette": {
+      "type": "enum",
+      "label": "Colors",
+      "default": "auto",
+      "options": [
+        { "value": "auto", "label": "Follow the Kp index" },
+        { "value": "green", "label": "Green curtain" },
+        { "value": "violet", "label": "Green and violet" },
+        { "value": "storm", "label": "Red storm" },
+        { "value": "ice", "label": "Polar ice" },
+        { "value": "pink", "label": "Pink fringe" },
+        { "value": "sunset", "label": "Sunset" },
+        { "value": "cyber", "label": "Cyber" },
+        { "value": "moon", "label": "Moonlight" }
+      ]
+    },
+    "live": { "type": "boolean", "label": "Wallpaper follows the live Kp index", "default": true },
+    "alert": { "type": "boolean", "label": "Sound when aurora is visible now", "default": true },
+    "clouds": { "type": "integer", "label": "Too cloudy above, %", "default": 60, "min": 10, "max": 100, "step": 10 }
+  }
+}

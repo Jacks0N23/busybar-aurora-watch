@@ -6,7 +6,7 @@ Aurora Watch turns the front display into a living aurora: curtains of light rip
 
 - Eight palettes: green curtain, green and violet, red storm, polar ice, pink fringe, sunset, cyber, moonlight. Turn the wheel to try them.
 - The back display names the colors and the space weather in words, such as "Kp 3.3, unsettled", with the Kp for the next three days.
-- Turn the live Kp off and it is pure ambient art that makes no network request at all.
+- Set Mode to Wallpaper only and turn the live Kp off, and it is pure ambient art that makes no network request at all.
 
 ## A forecast where aurora can reach
 

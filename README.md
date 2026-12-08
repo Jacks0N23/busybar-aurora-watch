@@ -21,7 +21,7 @@ A living aurora for your BUSY Bar. Curtains of green, violet or red light ripple
 
 ## Two apps in one
 
-**Wallpaper, for everyone.** The front display is always the aurora. With "Wallpaper follows the live Kp index" on, the planet's Kp index from NOAA drives it: a quiet day gives a low, calm green curtain, a geomagnetic storm a tall, fast, bright one, and with "Colors: Follow the Kp index" the tops turn violet when active and red in a storm. The back display shows the colors' name, the space weather in words ("Kp 3.3, unsettled") and the Kp for the next three days. Turn the live Kp off and the app makes no network request at all.
+**Wallpaper, for everyone.** The front display is always the aurora. With "Wallpaper follows the live Kp index" on, the planet's Kp index from NOAA drives it: a quiet day gives a low, calm green curtain, a geomagnetic storm a tall, fast, bright one, and with "Colors: Follow the Kp index" the tops turn violet when active and red in a storm. The back display shows the colors' name, the space weather in words ("Kp 3.3, unsettled") and the Kp for the next three days. Set Mode to Wallpaper only and turn the live Kp off, and the app makes no network request at all. In the other modes the forecast still reads NOAA, Open-Meteo and, for a place on Auto, get.geojs.io.
 
 **Forecast, where aurora can reach.** In Auto mode the app finds your place (from the settings, or by IP address) and works out your geomagnetic latitude. If even the strongest storm could not bring aurora to your sky, it stays a wallpaper. Otherwise the front's corner shows a badge and the back display the forecast:
 
@@ -51,7 +51,7 @@ Change them in the BUSY Bar's web interface (Apps → Aurora Watch). The app pic
 - **Mode**: Auto (the forecast where aurora can reach you, the wallpaper elsewhere), Forecast always, or Wallpaper only. Default: Auto.
 - **Your sky**: your place. Auto finds it by IP address with get.geojs.io; pick a place on the map to use it instead and to send no request to geojs.
 - **Colors**: Follow the Kp index, Green curtain, Green and violet, Red storm, Polar ice, Pink fringe, Sunset, Cyber, Moonlight. Default: Follow the Kp index.
-- **Wallpaper follows the live Kp index**: Default: on.
+- **Wallpaper follows the live Kp index**: Default: on. Off, the wallpaper keeps a medium intensity; with Mode on Wallpaper only the app then makes no network request.
 - **Sound when aurora is visible now**: Default: on.
 - **Too cloudy above, %**: Default: 60.
 
